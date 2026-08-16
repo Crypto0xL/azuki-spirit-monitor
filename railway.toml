@@ -1,0 +1,2 @@
+[deploy]
+startCommand = "python azuki_spirit_monitor.py"
